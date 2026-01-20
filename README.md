@@ -40,4 +40,4 @@ The application follows the **MVI (Model–View–Intent)** architecture to ensu
 
 1. Clone the repository  
    ```bash
-   git clone https://github.com/bekzod1205/your-repo-name.git
+   git clone https://github.com/bekzod1205/MP3.git
